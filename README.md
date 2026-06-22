@@ -1,2 +1,2 @@
 # DSA
-Leetcode problems
+Leetcode and GeeksforgeekS
