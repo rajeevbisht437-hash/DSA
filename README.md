@@ -1,2 +1,2 @@
 # DSA
-Leetcode and GeeksforgeekS
+Leetcode and GeeksforGeeks
